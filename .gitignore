@@ -1,0 +1,42 @@
+# Maven and general build output
+target/
+!**/src/main/**/target/
+!**/src/test/**/target/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+generated-sources/
+classes/
+test-classes/
+.performance_log
+
+# Maven wrapper
+.mvn/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Compiled artifacts and archives
+*.class
+*.log
+*.jar
+*.war
+*.ear
+*.nar
+*.zip
+*.tar
+*.gz
+*.tmp
+*.swp
+
+# IDE files
+.idea/
+*.iws
+*.iml
+*.ipr
+.project
+.settings/
+.vscode/
+.history/
+
+# Operating systems
+.DS_Store
+Thumbs.db
